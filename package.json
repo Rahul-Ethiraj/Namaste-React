@@ -1,0 +1,29 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "This is React by Rahul Ethiraj",
+  "keywords": [
+    "react",
+    "namste",
+    "react",
+    "react-app"
+  ],
+  "homepage": "https://github.com/Rahul-Ethiraj/Namaste-React#readme",
+  "bugs": {
+    "url": "https://github.com/Rahul-Ethiraj/Namaste-React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rahul-Ethiraj/Namaste-React.git"
+  },
+  "license": "ISC",
+  "author": "Rahul Ethiraj",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
