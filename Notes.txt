@@ -1,0 +1,290 @@
+Day -1
+
+
+�
+�
+Inception! ( Namaste-React 
+)
+💡
+💡
+Please make sure to follow along with the whole ”Namaste 
+React" series, starting from Episode-1 and continuing 
+through each subsequent episode. The notes are designed 
+to provide detailed explanations of each concept along 
+with examples to ensure thorough understanding. Each 
+episode builds upon the knowledge gained from the 
+previous ones, so starting from the beginning will give 
+you a comprehensive understanding of React development.
+I've got a quick tip for you. To get the most out of 
+these notes, it's a good idea to watch Episode-1 first. 
+Understanding what ”Akshay” shares in the video will make 
+these notes way easier to understand. 
+1
+Inception!  Namaste-React )
+So Let’s begin our Namaste React Journey  
+In this course we will study how the React 
+concepts are actually applied into the industry 
+i.e. into the real world projects.
+So are you ready to fall in love with React????
+Introducing React.
+Q ) What is React? Why React is known as ‘React’?
+React is a JavaScript Library. The name ‘React’ was chosen 
+because the library was designed to allow developers to react 
+to changes in state and data within an application, and to 
+update the user interface in a declarative and efficient 
+manner.
+Q ) What is Library?
+Library is a collections of prewritten code snippets that can 
+be used and reused to perform certain tasks. A particular 
+JavaScript library code can be plugged into application code 
+which leads to faster development and fewer vulnerabilities to 
+have errors.
+Examples: React, jQuery
+Q ) What is Framework?
+Framework provides a basic foundation or structure for a 
+website or an application.
+2
+Inception!  Namaste-React )
+Examples: Angular
+Q ) Similarities between Library and Framework?
+Frameworks and libraries are code written by third parties to 
+solve regular/common problems or to optimise performance.
+Q ) Difference between Library and Framework?
+A key difference between the two is Inversion of control. When 
+using a library, the control remains with the developer who 
+tells the application when to call library functions. When 
+using a framework, the control is reversed, which means that 
+the framework tells the developer where code needs to be 
+provided and calls it as it requires.
+* Emmet:
+Emmet is the essential toolkit for web-developers. It allows you 
+to type shortcuts that are then expanded into full-fledged 
+3
+Inception!  Namaste-React )
+boiler plate code for writing HTML and CSS.
+Q ) Create Hello World Program using only HTML?
+Q ) Create Hello World Program using only JavaScript?
+4
+Inception!  Namaste-React )
+Q ) Create Hello World Program using only React?
+* Cross Origin:
+The crossorigin attribute in the script tag enables Cross
+Origin Resource Sharing (CORS) for loading external JavaScript 
+files from different origin than the hosting web page. This 
+allows the script to access resources from the server hosting 
+the script, such as making HTTP requests or accessing data.
+Q ) What is {} denotes in above code?
+5
+Inception!  Namaste-React )
+This (id='title'), classes, etc should come under {}. Whenever 
+I'm passing inside {}, will go as tag attributes of h1.
+📢
+NOTE: React will overwrite everything inside "root" and 
+replaces with whatever given inside render.
+Q ) Do the below HTML code in React?
+6
+Inception!  Namaste-React )
+To build the structure like this in React
+7
+Inception!  Namaste-React )
+
+
+
+
+day-2
+
+Theory Assignment: 
+●  - What is `NPM`? 
+●  - What is `Parcel/Webpack`? Why do we need it? 
+●  - What is `.parcel-cache` 
+●  - What is `npx` ? 
+●  - What is difference between `dependencies` vs `devDependencies` 
+●  - What is Tree Shaking? 
+●  - What is Hot Module Replacement? 
+●  - List down your favourite 5 superpowers of Parcel and describe any 3 of them in your 
+own words. 
+●  - What is `.gitignore`? What should we add and not add into it? 
+●  - What is the difference between `package.json` and `package-lock.json` 
+●  - Why should I not modify `package-lock.json`? 
+●  - What is `node_modules` ? Is it a good idea to push that on git? 
+●  - What is the `dist` folder? 
+●  - What is `browserlists` 
+Read about dif bundlers: vite, webpack, parcel 
+●  Read about:  ^ - caret and ~ - tilda 
+●  Read about Script types in html (MDN Docs)
+
+episode 2 
+
+�
+�
+Igniting Our App! ( 
+Namaste-React )
+💡
+💡
+Please make sure to follow along with the whole ”Namaste 
+React" series, starting from Episode-1 and continuing 
+through each subsequent episode. The notes are designed 
+to provide detailed explanations of each concept along 
+with examples to ensure thorough understanding. Each 
+episode builds upon the knowledge gained from the 
+previous ones, so starting from the beginning will give 
+you a comprehensive understanding of React development.
+I've got a quick tip for you. To get the most out of 
+these notes, it's a good idea to watch Episode-2 first. 
+Understanding what ”Akshay” shares in the video will make 
+these notes way easier to understand. 
+1
+Igniting Our App!  Namaste-React )
+So far, here’s what we have learned in the 
+previous episode. 
+We studied about Libraries, Frameworks, their 
+differences.
+We have also created Hello World! using HTML, 
+JavaScript, and React.
+We have also studies about what is Emmet, CORS 
+(Cross Origin)
+Igniting Our App.
+Q ) To make our app production ready what should we do?
+📢
+Minify our file (Remove console logs, bundle things up)
+Need a server to run things
+NOTE: Minify —> Optimization —>Clean console —> Bundle
+* Bundlers:
+A bundler is a tool that bundles our app, packages our app so 
+that it can be shipped to production.
+Examples of Bundlers:
+2
+Igniting Our App!  Namaste-React )
+Webpack
+📢
+Vite
+Parcel
+NOTE: In create-react-app, the bundler used is webpack.
+* Package Manager:
+Bundlers are packages. If we want to use a package in our 
+code, we have to use a package manager.
+We use a package manager known as npm or yarn
+* Configuring the Project:
+npm init
+It creates a package.json file.
+Now to install parcel we will do:
+npm install -D parcel
+Now we will get a package-lock.json file.
+* package.json:
+Package.json file is a configuration for NPM. Whatever 
+packages our project needs, we install those packages using 
+npm install <packageName>.
+3
+Igniting Our App!  Namaste-React )
+Once package installation is complete, their versions and 
+configuration related information is stored as dependencies 
+inside package.json file.
+* package-lock.json:
+Package-lock.json locks the exact version of packages being 
+used in the project.
+Q ) What is difference between package.json and 
+package.lock.json?
+In package. json we have information about generic version 
+of installed packages whereas in package.lock.json we have 
+information about the specific or exact version of 
+installed packages.
+* node_modules:
+Which gets installed is like a database for the npm.
+Every dependency in node_module will have its package.json.
+Node modules are very heavy so we should always put this in 
+git ignore.
+NOTE: Never touch node_modules and package-lock.json
+📢
+* To ignite our app:
+4
+Igniting Our App!  Namaste-React )
+npx parcel index.html
+npx means ‘execute using npm’
+index.html is the entry point
+* Hot Module Replacement (HMR):
+It means that parcel will keep a track of all the files which 
+you are updating.
+There is File Watcher Algorithm (written in C++). It keeps 
+track of all the files which are changing realtime and it 
+tells the server to reload.
+These are all done by PARCEL
+* parcel-cache:
+Parcel caches code all the time.
+When we run the application, a build is created which takes 
+some time in ms.
+If we make any code changes and save the application, another 
+build will be triggered which might take even less time than 
+the previous build.
+This reduction of time is due to parcel cache.
+Parcel immediately loads the code from the cache every time 
+there is a subsequent build.
+On the very first build parcel creates a folder .parcel
+cache where it stores the caches in binary codeformat.
+Parcel gives faster build, faster developer experience 
+because of caching.
+5
+Igniting Our App!  Namaste-React )
+* dist:
+It keeps the files minified for us.
+When bundler builds the app, the build goes into a folder 
+called dist.
+The `/dist` folder contains the minimized and optimised 
+version the source code.
+Along with the minified code, the /dist folder also comprises 
+of all the compiled modules that may or may not be used with 
+other systems.
+When we run command:
+npx parcel index.html
+This will create a faster development version of our project 
+and serves it on the server.
+When I tell parcel to make a production build:
+npx parcel build index.html
+6
+Igniting Our App!  Namaste-React )
+It creates a lot of things, minify your file.
+And the parcel will build all the production files to 
+the dist folder.
+* Parcel features at a glance:
+Hot Module Replacement (HMR)
+File Watcher Algorithm - C++
+Bundling
+Minify Code
+Cleaning our code
+Dev and production build
+7
+Igniting Our App!  Namaste-React )
+Super fast build algorithm
+Image Optimization
+Caching while development
+Compression
+Compatible with older browser versions
+Https on dev
+Image Optimization
+Port No
+Consistency Hashing Algorithm
+Zero Config
+Tree Shaking
+* Transitive Dependencies :
+We have our package manager which takes care of our 
+transitive dependencies of our code.
+If we’ve to build a production ready app which uses all 
+optimisations (like minify, bundling, compression, etc), we 
+need to do all these.
+But we can’t do this alone, we need some dependencies on it. 
+Those dependencies are also dependent on other dependencies.
+8
+Igniting Our App!  Namaste-React )
+* Browserslist:
+Browserslist is a tool that specifies which browsers should 
+be supported/compatible in your frontend app.
+It makes our code compatible for a lot of browsers.
+In package.json file do:
+9
+Igniting Our App!  Namaste-React )
+* Tree Shaking:
+Tree shaking is a process of removing the unwanted code that 
+we do not use while developing the application. 
+In computing, tree shaking is a dead code elimination 
+technique that is applied when optimizing code.
+10
+Igniting Our App!  Namaste-React )
