@@ -1,6 +1,17 @@
-import {IMG_URL} from "../../utils/constants";
+
+import IMG_URL from "../utils/constants";
+import { useState } from "react";
+
+
+
 
 const Header =()=>{
+
+
+   const [Namelogin, setNamelogin]= useState("Login");
+    
+    console.log("Header Rendered")
+    
 
     return (
 
@@ -14,6 +25,11 @@ const Header =()=>{
             <li>About</li>
             <li>Contact</li>
             <li>Cart</li>
+            <button className="login-btn" onClick={()=>{
+                Namelogin === "Login" ? setNamelogin("Logout"): setNamelogin("Login");
+            }}>
+                {Namelogin}
+            </button>
         </ul>  
     </div>
     </div>
