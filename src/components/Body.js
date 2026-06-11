@@ -17,17 +17,26 @@ const [SearchText, setSearchText]= useState("");
     const fetchdata = async () => {
   
     const response = await fetch(
-      "https://www.themealdb.com/api/json/v1/1/search.php?s=chicken"
-    );
+  "https://corsproxy.io/?https://www.swiggy.com/dapi/restaurants/list/v5?lat=13.0697174&lng=80.2432839&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING"
+);
 
     console.log(response.status);
 
     const json = await response.json();
     
 
-    console.log(json);
-    setListofRestaurants(json.meals);
-    setFilteredList(json.meals);
+   console.log(json);
+
+const restaurants =
+  json?.data?.cards
+    ?.find(
+      (card) =>
+        card?.card?.card?.gridElements?.infoWithStyle?.restaurants
+    )
+    ?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
+
+setListofRestaurants(restaurants);
+setFilteredList(restaurants);
  
   
 };
